@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 ![Papers](https://img.shields.io/badge/papers-217-blue)
-![Projects](https://img.shields.io/badge/projects-82-blue)
+![Projects](https://img.shields.io/badge/projects-83-blue)
 ![Benchmarks](https://img.shields.io/badge/benchmarks-69-blue)
 
 Memory for LLMs and AI agents: the systems that let models remember across turns,
@@ -158,6 +158,7 @@ listed because they define what users expect memory to do.
 | [Gemini personalization](https://support.google.com/gemini/answer/15637730) | closed | kv | no | yes | Past-chat recall and personal context settings in Gemini |
 | [Glean](https://www.glean.com) | closed | vector, graph | no | yes | Enterprise work assistant with a knowledge graph and personal memory over company data |
 | [Graphlit](https://graphlit.com) | closed | graph, vector | yes | yes | Managed API platform that ingests unstructured content into a knowledge graph plus vector index for agents |
+| [MemoryRouter](https://memoryrouter.ai) | closed | vector | yes | yes | Hosted memory vault reached over a remote MCP endpoint and shared across the AI clients a person connects |
 | [SID](https://www.sid.ai) | closed | vector | no | yes | Closed-source retrieval API connecting user accounts (email, drive, chat) as personal context for LLM apps |
 
 ## Framework Memory Modules
