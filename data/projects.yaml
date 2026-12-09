@@ -638,6 +638,16 @@
   mcp: true
   hosted: true
   desc: Managed API platform that ingests unstructured content into a knowledge graph plus vector index for agents
+- name: MemoryRouter
+  repo: null
+  site: https://memoryrouter.ai
+  category: platform
+  oss: false
+  backend:
+  - vector
+  mcp: true
+  hosted: true
+  desc: Hosted memory vault reached over a remote MCP endpoint and shared across the AI clients a person connects
 - name: SID
   repo: null
   site: https://www.sid.ai
