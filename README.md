@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 ![Papers](https://img.shields.io/badge/papers-217-blue)
-![Projects](https://img.shields.io/badge/projects-82-blue)
+![Projects](https://img.shields.io/badge/projects-83-blue)
 ![Benchmarks](https://img.shields.io/badge/benchmarks-69-blue)
 
 Memory for LLMs and AI agents: the systems that let models remember across turns,
@@ -127,6 +127,7 @@ any MCP client.
 
 | Project | License | Backend | MCP | Hosted | What it is |
 |---|---|---|---|---|---|
+| [AIPCS](https://github.com/randallcmark/aipcs-mcp) | Apache-2.0 | sql | yes | no | Agent-defined schemas, exact field and tag search, and revision history across sessions using SQLite or PostgreSQL |
 | [Basic Memory](https://github.com/basicmachines-co/basic-memory) | AGPL-3.0 | files | yes | no | Local-first Markdown knowledge base over MCP, Obsidian-compatible notes as agent memory |
 | [MCP Memory Server (official)](https://github.com/modelcontextprotocol/servers) | other | graph, files | yes | no | Reference knowledge-graph memory server from the MCP project: entities, relations, observations |
 | [Redis Agent Memory Server](https://github.com/redis/agent-memory-server) | other | vector, kv | yes | no | Redis-backed working and long-term memory service with MCP and REST interfaces |
