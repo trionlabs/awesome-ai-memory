@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 ![Papers](https://img.shields.io/badge/papers-217-blue)
-![Projects](https://img.shields.io/badge/projects-82-blue)
+![Projects](https://img.shields.io/badge/projects-83-blue)
 ![Benchmarks](https://img.shields.io/badge/benchmarks-69-blue)
 
 Memory for LLMs and AI agents: the systems that let models remember across turns,
@@ -142,6 +142,7 @@ session context that survive the context window.
 | [ByteRover (formerly Cipher)](https://github.com/campfirein/byterover-cli) | other | vector | yes | no | Shared memory layer for coding agents via MCP; works with Claude Code, Cursor, Windsurf and Copilot |
 | [Claude Code memory](https://docs.claude.com/en/docs/claude-code/memory) | closed | files | no | yes | CLAUDE.md project instructions plus auto-memory directories persisting context across sessions |
 | [claude-mem](https://github.com/thedotmack/claude-mem) | Apache-2.0 | vector, sql | yes | no | Claude Code plugin that compresses session transcripts into searchable persistent memory |
+| [ClickHouse Loom](https://github.com/ClickHouse/loom) | Apache-2.0 | sql, vector | yes | no | Self-hosted memory, code index and docs for coding agents on one ClickHouse server; flags memories when linked code changes ([site](https://loom.clickhouse.com/docs)) |
 | [Cursor Memories](https://docs.cursor.com/context/memories) | closed | files | no | yes | Auto-generated rules from past conversations, scoped per project |
 | [MCP Memory Keeper](https://github.com/mkreyman/mcp-memory-keeper) | MIT | sql | yes | no | SQLite-backed MCP server preserving coding session context, decisions and progress across compactions |
 | [Windsurf Memories](https://docs.windsurf.com/windsurf/cascade/memories) | closed | files | no | yes | Cascade auto-memories and user rules persisting context between sessions |
