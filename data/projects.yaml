@@ -331,6 +331,16 @@
   paper: '2501.13956'
   desc: Agent memory service built on the Graphiti temporal knowledge graph; tracks facts with validity intervals
   license: Apache-2.0
+- name: AIPCS Local
+  repo: randallcmark/aipcs-mcp
+  category: mcp-server
+  oss: true
+  backend:
+  - sql
+  mcp: true
+  hosted: false
+  desc: Agents organise memory in SQLite or PostgreSQL, recall records by field or tag across sessions and track revisions
+  license: Apache-2.0
 - name: Basic Memory
   repo: basicmachines-co/basic-memory
   category: mcp-server
